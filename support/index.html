@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://crumbpivot.maple.xin/support/">
+  <meta name="color-scheme" content="light">
+  <title>Support and dough calculations · CrumbPivot</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap" id="top" tabindex="-1">
+    <div class="identity">
+      <a class="brand" href="../index.html"><span aria-hidden="true" class="mark"></span>CrumbPivot</a>
+      <span class="status">Baking tools</span>
+    </div>
+    <nav class="primary" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="index.html" aria-current="page">Support</a>
+        <a href="../privacy/index.html">Privacy</a>
+        <a href="../delete/index.html">Delete data</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="intro">
+      <p class="eyebrow">01 / Support</p>
+      <h1>Correct a weighing mistake</h1>
+      <p class="lead">If the number is wrong, correct the record. If the extra water really went in, keep that weight and calculate what to add.</p>
+      <p class="contact">Need private help? Email the developer of CrumbPivot at <a class="email" href="mailto:itzhaolei@foxmail.com">itzhaolei@foxmail.com</a>. Use a made-up example. Please leave out private records, recipe files, backups and device logs. <a href="../privacy/index.html#contact">Email and privacy</a></p>
+    </header>
+    <div class="reader">
+      <nav class="contents" aria-label="On this page">
+        <p class="eyebrow">On this page</p>
+        <ul>
+          <li><a href="#recalculate">Recalculate a bowl</a></li>
+          <li><a href="#faq">Common questions</a></li>
+          <li><a href="#undo">Undo a mistake</a></li>
+          <li><a href="#snapshots">Saved bowls</a></li>
+          <li><a href="#save">Trouble saving</a></li>
+          <li><a href="#feedback">Feedback and ratings</a></li>
+        </ul>
+      </nav>
+      <div class="prose">
+        <section aria-labelledby="recalculate">
+          <h2 id="recalculate" tabindex="-1">An extra 35 g of water</h2>
+          <p>Your recipe calls for 500 g flour, 350 g water and 10 g salt. You poured 385 g water. With no starter, the bowl is now at 77% hydration. Both percentages below use total flour as the base.</p>
+          <p>To try these numbers separately, choose <b>New bowl</b> in the Workbench menu. Choose <b>Save current &amp; start</b> if there is space. At 40 snapshots, check the name and position shown before choosing <b>Replace snapshot</b>, or cancel to make room yourself.</p>
+          <ol class="method">
+            <li><strong>Check the actual weights.</strong> If the ledger is closed, tap <b>Open bowl ledger</b> in <b>Workbench</b>. For a single starting entry, tap <b>Correct this record</b>. Enter 500 g flour, 385 g water, 0 g starter and 10 g salt. Review the changes, then tap <b>Confirm corrected facts</b> → <b>Save correction</b> → <b>Done</b>. If you have several entries, count each addition only once.</li>
+            <li><strong>Set the recipe targets.</strong> Tap <b>Edit</b> beside <b>CHOOSE THE DESTINATION</b>. Set <b>Target hydration</b> to 70 and <b>Scale division</b> to 1 g for this example. Turn on <b>Also hold salt in proportion</b>. Enter 2 for <b>Salt / total flour</b> and tap <b>Apply</b>.</li>
+            <li><strong>Set what is left.</strong> Tap <b>Edit</b> beside <b>What’s left on the shelf</b>. Allow 50 g flour and 1 g salt. Set water and starter to 0 g, then tap <b>Apply</b>.</li>
+          </ol>
+          <div class="ledger">
+            <h3>Check the proposed addition</h3>
+            <dl>
+              <div><dt>Flour</dt><dd>500 g + 50 g = 550 g</dd></div>
+              <div><dt>Water</dt><dd>385 g ÷ 550 g = 70%</dd></div>
+              <div><dt>Salt</dt><dd>10 g + 1 g = 11 g</dd></div>
+            </dl>
+            <p>11 g ÷ 550 g gives 2% salt. Tap <b>Show the calculation</b> to check the plan before weighing.</p>
+          </div>
+          <p>After adding both ingredients exactly as shown, tap <b>I added this tray</b> → <b>Yes, I added it</b>. For a single step, use <b>Open countertop mode</b> instead. Weigh the suggested ingredient separately. Enter what went in under <b>Actually added</b>, tap <b>Confirm actual weight</b>, then choose <b>Yes, record it</b> or <b>Not yet</b>. Saving a single step records only that ingredient and deducts it from capped stock. Return to the workbench for a fresh calculation.</p>
+        </section>
+        <section aria-labelledby="faq">
+          <h2 id="faq" tabindex="-1">Common questions</h2>
+          <h3>How do I count starter?</h3>
+          <p>Enter the whole starter weight and <b>This starter’s hydration</b>. For example, 100 g of starter at 100% provides 50 g flour and 50 g water. Enter only the extra plain flour and water in their own fields. Missing hydration for starter already in the bowl blocks calculation. Zero means no water.</p>
+          <p><b>Shelf starter hydration</b> describes future additions only. If you do not know it, set the remaining starter weight to 0 g.</p>
+          <h3>Does the tray check my baking pan?</h3>
+          <p>The addition tray lists ingredients to weigh. CrumbPivot cannot check pan dimensions, capacity, oven settings or how much the dough will rise. Check your pan separately. The app cannot weigh ingredients, predict fermentation or assess food safety.</p>
+          <h3>Why is there no tray?</h3>
+          <p>A blank stock cap allows any amount. Zero permits none. With only 49 g of flour in the example above, the target is out of reach. Tap <b>Check the stock caps</b>. Treat <b>Without stock caps</b> as a shopping reference. <b>No additions needed</b> means the selected targets are already met.</p>
+          <h3>Why does the scale result differ?</h3>
+          <p>Choose 1 g or 0.1 g to match your scale. The app rounds additions up and checks nearby steps if a cap would be exceeded. Review <b>verified hydration</b> and <b>target difference</b> in percentage points. If you see <b>The scale is too coarse</b>, no nearby nonzero step fits. Use <b>Review scale &amp; target</b>.</p>
+          <h3>Why won’t a number save?</h3>
+          <p>Enter numbers without units or thousands separators. Use a point or comma and up to four decimal places. Each weight or cap can be 0–20,000 g. Starter hydration can be 0–300%. Type a target above 0% up to 200% for hydration, or above 0% up to 10% for salt.</p>
+        </section>
+        <section aria-labelledby="undo">
+          <h2 id="undo" tabindex="-1">What can I undo?</h2>
+          <p>Open the three-dot menu in <b>Workbench</b>. Choose <b>Undo plan change</b> if available to restore the last plan once.</p>
+          <p>Only if you logged the last addition by mistake, choose <b>Undo mistaken entry</b> → <b>Undo mistaken record</b>. It cannot remove ingredients. Only verified deductions since the last count of that ingredient are returned. An older entry without a receipt gives no stock credit. Check the history and recount if needed.</p>
+          <p>If the actual weight differs, correct that ledger entry. Check <b>History</b> for a summary. After correcting a tray entry, recount your remaining stock and tap <b>Apply</b> on the shelf. Editing the record cannot remove ingredients from dough.</p>
+        </section>
+        <section aria-labelledby="snapshots">
+          <h2 id="snapshots" tabindex="-1">Where is my earlier bowl?</h2>
+          <p>Use <b>Save a snapshot</b> in the Workbench menu for a separate copy. In <b>My bowls</b>, check the name, target and entry count. Choose <b>Open a working copy</b> and, if space is available, <b>Save current &amp; open</b>. The original stays on the shelf.</p>
+          <p>The current bowl is separate from the 40 snapshot slots. Starting a new bowl, opening a copy, trying a practice bowl or restoring a backup saves the current bowl first. On a full shelf, check the proposed snapshot’s number and name. Choose <b>Replace snapshot</b> to replace only that one, or cancel. If the names match, compare the numbers on the shelf. Opening a copy preserves the selected original.</p>
+          <h3>How can I restore one bowl?</h3>
+          <p>In <b>My bowls</b>, choose <b>Export current bowl as JSON</b> or <b>Export snapshot as JSON</b>. Save each backup separately. A text report is for reading only. To restore, choose <b>Restore a copy</b>, paste the unchanged JSON text, use the backup review button and check the name and entries. Tap <b>Save current &amp; open</b>, then review the confirmation. Cancel if anything looks wrong. If the backup is rejected, keep the original and check that you pasted the entire backup. <a href="../delete/index.html#export">Keep copies before resetting</a>.</p>
+          <h3 id="save" tabindex="-1">What if saving fails?</h3>
+          <p class="caution">If the ingredient already went in, do not add it again. Keep CrumbPivot open. The pending entry is only in memory and closing the app can lose it. Free up storage if needed and tap <b>Retry saving only</b>. If you need a written record, choose <b>Export unsaved note</b>. That note cannot be imported as a backup.</p>
+          <p>While the addition is pending, you cannot switch bowls, clear data or make a JSON backup. A failed write leaves the previous saved record in place. If the app cannot read that file, it protects it against replacement. Avoid reinstalling the app. For help, describe the warning without sending the file.</p>
+        </section>
+        <section aria-labelledby="feedback">
+          <h2 id="feedback" tabindex="-1">Prepare feedback privately</h2>
+          <p>In <b>My bowls</b>, tap the gear, then <b>About &amp; privacy</b> → <b>Write &amp; export feedback</b>. Choose <b>Suggestion</b> or <b>Issue</b> and fill in <b>Description</b>. For an issue, say what you expected and what happened. Use made-up weights such as 500 g of flour and 385 g of water.</p>
+          <p class="caution"><strong>Use a made-up example.</strong> Leave out personal information, credentials, payment details, health information and raw data such as original recipes, exports or device logs.</p>
+          <p>Tap <b>Review text to share</b>. Under <b>Full text to share</b>, check the type, description, any issue steps you entered, and the app version and build number when available. Turn on <b>I reviewed the text and want to share it</b>, then tap <b>Choose where to share</b>. Pick a trusted destination in the system share sheet or cancel. No bowl records or diagnostics are attached.</p>
+          <p>The optional form check runs entirely on your device. Only the <b>Issue</b> form requires <b>Steps to reproduce</b>. Suggestions omit them. If you exceed a form limit, you can still edit or manually share the full draft. Turning on <b>I reviewed these fields</b> confirms your review on this device only. Nothing is sent automatically. To edit, tap <b>Cancel</b> or <b>Back to draft</b> from either review screen. This keeps your draft and clears confirmation. Review it again after editing. Preparing a draft or opening the share sheet does not deliver a message. For help or a <a href="../privacy/index.html#choices">privacy request</a>, email <a class="email" href="mailto:itzhaolei@foxmail.com">itzhaolei@foxmail.com</a> yourself.</p>
+          <h3>How ratings differ from support</h3>
+          <p><b>Rate CrumbPivot</b> in <b>About &amp; privacy</b> requests an App Store prompt. Apple decides whether it appears. A rating does not send a support request.</p>
+          <p>For help without a connection, open <b>About &amp; privacy</b> → <b>Offline help &amp; privacy</b>. Copying the email address works offline. Sending mail and visiting the website require a connection for delivery.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap foot">
+    <p>CrumbPivot developer <span aria-hidden="true">·</span> Support and privacy<br><a class="email" href="mailto:itzhaolei@foxmail.com">itzhaolei@foxmail.com</a></p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
